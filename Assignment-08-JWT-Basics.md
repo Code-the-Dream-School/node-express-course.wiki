@@ -1,6 +1,6 @@
 We want to give you an opportunity to get creative and to do your own work, so for this assignment, you should try creating your own Express applications. If you don’t feel comfortable doing this yet, you can just emulate the instructor in the video as before. For either assignment, please complete the section at the bottom of this page on how to automatically save the authentication token in Postman.
 
-### Preferred Coding Assignment
+### Option 1: Preferred Coding Assignment
 
 You continue to work in the `node-express-course` repository. For this lesson, you work in the `05-JWT-Basics` directory. Create a new branch, `week8`. **This branch should be created when the `week7` branch is active**. Create a folder called `preferred` inside the `05-JWT-Basics` directory. Inside that folder, create an Express application. You’ll need to do an `npm init` inside that folder (you can accept all the defaults), and you’ll need to `npm install` the `express`, `jsonwebtoken`, and `dotenv` packages. You also need to create a `.gitignore` file with `.env` and `/node_modules` as lines in that file. Follow best practices in organizing this application: you should have an `app.js` and then, in separate directories, your routes, middleware, and controllers. (You only need one file in each of these folders for this assignment.)
 
@@ -16,15 +16,15 @@ Test your application with Postman. What you test for the `POST` request should 
 
 Optionally, you could create a simple HTML and JavaScript front end for the application in a preferred/public directory. The front end would have a login form, and would make a fetch or axios request to the back end API to do the login, saving the resulting token in local storage. Then it would send another fetch or axios request to the back end, with a Bearer token in the authorization header, to get the hello message, displaying the result to the user. This is only a few lines of work, and you can look at the video instructor’s example.
 
-### Alternate Coding Assignment
+### Option 2: Alternate Coding Assignment
 
 This is only in case you aren’t confident that you can complete the preferred coding assignment. You continue to work in the `node-express-course` repository. For this lesson, you work in the `05-JWT-Basics/starter` directory. Create a new branch, `week8`. **This branch should be created when the `week7` branch is active**. Then run `npm install` to install the required node packages. Duplicate the steps that the instructor performs, testing with Postman as you go. There are two routes to test, a `POST` route to `/api/v1/login`, and a `GET` request, to `/api/v1/dashboard`. For the `GET` request, you have to configure the authorization for that request in Postman. First do the `POST` request and copy the token to the clipboard. Then go to the `GET` request and click on `Authorization`. Select `Bearer` and paste in the token value. Then save the request and try it.
 
-### Saving the Token Automatically in Postman
+### Must Complete: Saving the Token Automatically in Postman
 
 This is a little complicated, but you should learn to do it for use in future assignments. First click on New in the upper left, and select Environment. Set the title to JWT Basics. Then on the upper right, click on Environments and set it to JWT Basics, to make that environment active.
 
-![Walkthrough of Postman environment intialization](./images/lesson8-postman-init.gif)  
+![Walkthrough of Postman environment intialization](https://github.com/Code-the-Dream-School/node-express-course/blob/526b144ae0a5a7d7c74037b593aed7032a856ed6/lessons/images/lesson8-postman-init.gif?raw=true)  
 _(right-click and open image in a new tab to see it a little larger)_
 
 Now open up the POST request for logon. Click on tests. Then enter the following code:
@@ -34,7 +34,7 @@ const jsonData = pm.response.json();
 pm.environment.set("token", jsonData.token);
 ```
 
-![Screenshot of setting a variable from the Postman environment](./images/lesson8-postman-env.png)
+![Screenshot of setting a variable from the Postman environment](https://github.com/Code-the-Dream-School/node-express-course/blob/526b144ae0a5a7d7c74037b593aed7032a856ed6/lessons/images/lesson8-postman-env.png?raw=true)
 
 This code reads the `"token"` attribute from the response JSON and saves it in the “token” environment variable that you created earlier. Then save and run the logon request. There is an icon on the upper right with an eye on it. This gives you a look at the environment. You should see the token in the environment.
 
