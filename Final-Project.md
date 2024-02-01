@@ -34,6 +34,7 @@ Do not include the MongoDB URI in your code, even temporarily. Use the dotenv NP
  - [ ] Create a Node/Express application from scratch using the MongoDB database. It must contain the following elements: 
 
 **Models & Controllers**
+
  - [ ] At least two Mongoose data models. One of these must be a User data model, as you need to implement logon.
  - [ ] Implement user registration and logon. If you are doing server side rendering, authentication must use Passport. If you are doing a full stack project, authentication must use JWT tokens. Passwords must be stored hashed.
  - [ ] Model attributes should use several different data types (number, string, boolean, date, array etc.).
@@ -47,6 +48,7 @@ Do not include the MongoDB URI in your code, even temporarily. Use the dotenv NP
  - [ ] Use best practices in the organization of application code and in indentation. You may want to use eslint and prettier to make sure your code complies.
 
 **User Interface**
+
 The user interface is the front end for full stack applications, or the EJS views for server side rendered applications. In either case, the UI should have these capabilities:
  - [ ] Registration, logon, and logoff are supported.
  - [ ] All CRUD operations for each of the data models besided the User model are supported.
@@ -54,16 +56,20 @@ The user interface is the front end for full stack applications, or the EJS view
  - [ ] Style your application. Again, this is not the focus, so keep it simple until you have done everything else.
 
 **Deployment**
+
  - [ ] Include security protections for your application. Include security packages like xss-clean and helmet, appropriately configured.
  - [ ] Deploy the application to Render.com.
 
 **Bonus Items (these are entirely optional)**
+
  - [ ] Do something extra.  This could be the implementation of a more complicated data model, or use of additional NPM packages, callouts to other public APIs, or whatever your creativity inspires.
  - [ ] Implement some test cases using Mocha, Chai, and Puppeteer.
  - [ ] For full stack applications, implement Swagger to document the API.
 
 **Submission**
+
 You should submit a link to a Github repository which contains your application. It is highly encouraged that you use git branches to implement each feature. This is so that if you make a mistake, it does not ruin the work you have done up to that point. Use your usual Submit Assignment button on your lesson page for the Final Project Completion lesson. The form will be slightly different than usual as we will ask what you would like to do with our program next.  You can also submit a link to your application on Render.com.
 
 **Presentation**
+
 Each student will present their application in a Zoom meeting.  You have 3-5 minutes to demonstrate your final project.  The presentation of your final project is not graded or assessed in anyway.  Presentation nights are to give you practice speaking to others about your work and for classmates to celebrate the successes they have achieved throughout class.
