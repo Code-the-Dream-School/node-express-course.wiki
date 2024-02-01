@@ -6,7 +6,9 @@ For this lesson, you continue to work in the `node-express-course/02-express-tut
 * Checkout `week4`.
 * Do: `git merge week3 -m "merge of changes to previous week lesson"`. This brings in all the changes from `week3` into your `week4` branch.
 
-At this point, you may get a merge conflict. This happens if there are changes to the same lines in the files in both the `week3` branch that you’re trying to merge in and the `week4` branch that you’re currently in. Git doesn’t know which versions of those lines you want to keep If you know how to resolve merge conflicts, this is the best way to proceed. If you do not know how to resolve merge conflicts, you will need to learn it sooner or later. There is a good tutorial **[here.](https://www.youtube.com/watch?v=lz5OuKzvadQ)** But, here is an alternate procedure:
+At this point, you may get a merge conflict. This happens if there are changes to the same lines in the files in both the `week3` branch that you’re trying to merge in and the `week4` branch that you’re currently in. Git doesn’t know which versions of those lines you want to keep If you know how to resolve merge conflicts, this is the best way to proceed. If you do not know how to resolve merge conflicts, you will need to learn it sooner or later. There is a good tutorial **[here.](https://www.youtube.com/watch?v=lz5OuKzvadQ)** 
+
+But, here is an alternate procedure:
 
 * Add and commit your changes to the `week4` branch.
 * Checkout `week3`, make the changes required, and add, commit, and push.
@@ -78,7 +80,9 @@ Then change the `router.get` and `router.post` statements to call these function
 
 Then move the logic for the statement to `controllers/people.js`, and update the `module.exports` statement in that file, as well as the require statement in the `routes/people.js`, so that the route calls the controller function you create. Add a `router.put` statement to `routes/people.j`s to update the people entry if it is found, and to return an error if it isn’t. The processing for this should be in the controller. Do a `router.delete` statement as well. Test these using Postman. For the delete, you might use `Array.filter()` to create the updated people array.
 
+
 ***
+
 
 **Optional Additional Assignment**
 
@@ -90,4 +94,6 @@ app.use(cookieParser());
 
 Now write a middleware function called `auth`. This checks for `req.cookies.name`. If that cookie is present, it sets` req.user` to the value, and calls `next`. If it is absent, it sets the res status to [401](https://http.dev/401) (which means unauthorized), and returns a message in a JSON object that says “unauthorized”. It **_does not_** call `next()` in this case. (Typically middleware would throw an error at this point, instead of returning a result.) Now add an `app.post("/logon")`, which should require a name in the body. If it is present, it should do a `res.cookie("name", req.body.name)`, and send back a 201 result code plus a message that says hello to the user. If name is not present, it should return a 400 and an error message in JSON. Now add an a`pp.delete("/logoff")`. This should do a `res.clearCookie("name")`, and then it should return a 200, with a message in JSON that the user is logged off. Now add an `app.get("/test")`. The auth middleware should be invoked in this `app.get` statement. The get should just return a 200, plus a message in JSON that says welcome to the user, whose name is in `req.user`. Then test this with Postman. You should be able to logon, logoff, and test, and the test should do something different depending on whether or not you are logged in.
 
-When you have completed your programming assignment, git add, git commit, and git push your branch, and create a pull request, so that you can include a link to your pull request in your homework submission.
+
+***
+
