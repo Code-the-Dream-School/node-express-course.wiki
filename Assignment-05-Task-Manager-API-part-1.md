@@ -1,4 +1,4 @@
-### Warm Up: Array Methods
+### Part 1: Array Methods
 
 The Task Manager you develop for this assignment requires you to use a number of methods of the JavaScript `Array` class. You should review those (lesson on [javascript.info](https://javascript.info/array-methods) & handbook on [FreeCodeCamp](https://www.freecodecamp.org/news/the-javascript-array-handbook/)). Open the `03-task-manager/optionalArrayMethodsReviewExtraAssignment.js` file. Instructions are inside the file, with examples. You can optionally implement the challenges required; this is recommended!
 
@@ -29,7 +29,7 @@ You will notice a `.gitignore` file in the `03-task-manager/starter` directory. 
 
 In the future, you would create the `.env` file at the start of any project, and you would make sure that the `.gitignore` file includes `.env`, before putting any secrets like the Mongo password into the `.env`. You would never put such secrets in your code, even temporarily.
 
-## Additional Assignment
+## Part 2: Knowledge Check
 
 Within the starter directory, create a file `quizAnswers.txt`. Put answers to the following questions in it.
 
