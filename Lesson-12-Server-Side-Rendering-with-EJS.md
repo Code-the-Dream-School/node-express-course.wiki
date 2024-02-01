@@ -20,6 +20,7 @@ The one with the equals sign executes code and returns the result in line as HTM
 
 ---
 
+
 Please be sure that you understand where each piece of JavaScript executes!
 
 The JavaScript for your controllers, routes, middleware, etc. executes on the server side. If you do a `console.log` for this code, it appears in the server terminal. The code you put into an EJS file also executes on the server side, to customize the page with variable data before it is sent to the browser.
