@@ -1,4 +1,6 @@
-In this lesson, you parse the query parameters passed with the REST request, appending the search filters that result to your find operation. As in the previous lesson, you communicate with a MongoDB database. The lesson starts at 3:07:00 of **[this video](https://www.youtube.com/watch?v=rltfdjcXjmk&t=11220)**, and continues to 5:05:34.
+In this lesson, you parse the query parameters passed with the REST request, appending the search filters that result to your find operation. As in the previous lesson, you communicate with a MongoDB database. The lesson starts at 3:07:00 of the video from the past two lessons and continues to 5:05:34.
+
+[CodingAddict - Build 4 Node/Express Projects](https://www.youtube.com/watch?v=rltfdjcXjmk&t=11220)
 
 ### Concept: Thenables
 
