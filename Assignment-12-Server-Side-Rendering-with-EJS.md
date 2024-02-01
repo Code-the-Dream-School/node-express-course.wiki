@@ -14,11 +14,11 @@ You can just copy the `.gitignore` file and the `.env` file from the `06-jobs-ap
 
 Next, run `git init` to make the directory a git repository. Then, log into Github and create a new repository called `jobs-ejs`. You create a new repository using the + button in the upper right of your Github screen. You do not use a template, the repository should be public, and you do not create a `README` or a `.gitignore`.
 
-![create new repo button](./images/create-new-repo.png)
+![create new repo button](https://github.com/Code-the-Dream-School/node-express-course/blob/526b144ae0a5a7d7c74037b593aed7032a856ed6/lessons/images/create-new-repo.png?raw=true)
 
 Once the repository has been created, you need to associate the Github repository with the repository on your laptop. You will see the following screen:
 
-![The github page for a newly created repository](./images/github-new.png)
+![The github page for a newly created repository](https://github.com/Code-the-Dream-School/node-express-course/blob/526b144ae0a5a7d7c74037b593aed7032a856ed6/lessons/images/github-new.png?raw=true)
 
 Click on the clipboard icon next to the URL to copy it. Then, in your laptop session for the jobs-ejs repository, type the following, where the URL is the one you copied to your clipboard
 
@@ -261,7 +261,7 @@ Then try the <http://localhost:3000/secretWord> URL. You will see that it works 
 
 If you go into developer tools in your browser, and click on the `Application` tab, you can check that a cookie with the name of `connect.sid` has been associated with your browser session.
 
-![screenshot of Application tab for viewing cookies](./images/lesson12-view-cookies.png)
+![screenshot of Application tab for viewing cookies](https://github.com/Code-the-Dream-School/node-express-course/blob/526b144ae0a5a7d7c74037b593aed7032a856ed6/lessons/images/lesson12-view-cookies.png?raw=true)
 
 This is the key used to retrieve session data. You can also see that the `HttpOnly` flag is set, so that browser-side code can’t access this cookie.
 
@@ -367,6 +367,6 @@ app.get("/secretWord", (req, res) => {
 
 This is how `res.locals` is loaded with the right stuff. However, we’d want to move the `res.locals` statements into a middleware routine that always runs (_after_ the flash middleware, but _before_ any of the routes), and we’ll do that eventually.
 
-### Submitting Your Work
+#### Looking Ahead
 
-To submit your work, you add, commit, and push your branch as usual, create a pull request and include a link to your pull request in the homework submission. In the next lesson, we will implement authentication using Passport, and in the final lesson, we’ll manage Jobs entries in the database.
+In the next lesson, we will implement authentication using Passport, and in the final lesson, we’ll manage Jobs entries in the database.
