@@ -2,7 +2,7 @@
 
 The Task Manager you develop for this assignment requires you to use a number of methods of the JavaScript `Array` class. You should review those (lesson on [javascript.info](https://javascript.info/array-methods) & handbook on [FreeCodeCamp](https://www.freecodecamp.org/news/the-javascript-array-handbook/)). Open the `03-task-manager/optionalArrayMethodsReviewExtraAssignment.js` file. Instructions are inside the file, with examples. You can optionally implement the challenges required; this is recommended!
 
-### Task Manager with Mongo Database
+#### Task Manager with Mongo Database
 
 In this lesson, you will
 
@@ -10,7 +10,7 @@ In this lesson, you will
 * Perform CRUD operations on that database
 * Only work on the back end. This means that to test your work, you must use Postman.
 
-## Warning: Skip download
+#### Warning: Skip download
 
 The instructor suggests that you download code via a link on johnsmilga.com.  
 **Don’t do this.**
@@ -21,7 +21,7 @@ Create a new git branch called `week5`. **This should be created when the week4 
 
 This week’s work is to be created in the `03-task-manager/starter` directory. Note that answers, if you get stuck, are in the `03-task-manager/final` directory, but try not to refer to that. Once you have changed directories to the `03-task-manager/starter` directory, you do an `npm install`. This loads the Node modules you will need for the assignment.
 
-## ⚠️ **Warning: Be Careful of Your Mongo Password!** ⚠️
+### ⚠️ **Warning: Be Careful of Your Mongo Password!** ⚠️
 
 The instructor pastes the Mongo database URI into the code. It includes a password. You may do the same to make sure it works. However, in general, you would _**NEVER**_ put a password or API key into your code because, when you push it to Github, it becomes public and anyone can access your data. There are hackers with Github scrapers that go looking for just such an exposure. A little later in the lesson, the instructor moves the Mongo URI into a `.env` file. This is where it should be kept.
 
@@ -29,7 +29,7 @@ You will notice a `.gitignore` file in the `03-task-manager/starter` directory. 
 
 In the future, you would create the `.env` file at the start of any project, and you would make sure that the `.gitignore` file includes `.env`, before putting any secrets like the Mongo password into the `.env`. You would never put such secrets in your code, even temporarily.
 
-## Part 2: Knowledge Check
+### Part 2: Knowledge Check
 
 Within the starter directory, create a file `quizAnswers.txt`. Put answers to the following questions in it.
 
