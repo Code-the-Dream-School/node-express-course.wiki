@@ -7,9 +7,9 @@ Careful!
 Please **don’t clone the original Code-the-Dream repository**,  
 as if you do that, you will not be able to push your work to Github.
 
-![Fork repo screenshot](./images/fork-button.png)
+[Fork repo screenshot](https://github.com/Code-the-Dream-School/node-express-course/blob/526b144ae0a5a7d7c74037b593aed7032a856ed6/lessons/images/fork-button.png?raw=true)
 
-![Git clone command screenshot](./images/git-clone.png)
+[Git clone command screenshot](https://github.com/Code-the-Dream-School/node-express-course/blob/526b144ae0a5a7d7c74037b593aed7032a856ed6/lessons/images/git-clone.png?raw=true)
 
 You will do all of your work inside the directory created by the `git clone` command. By default, this directory will be called “node-express-course”. Change directories so that you are inside that directory. Then create the **branch** for this week, using the command `git checkout -b week1`.
 
