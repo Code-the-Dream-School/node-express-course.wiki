@@ -78,7 +78,9 @@ Then change the `router.get` and `router.post` statements to call these function
 
 Then move the logic for the statement to `controllers/people.js`, and update the `module.exports` statement in that file, as well as the require statement in the `routes/people.js`, so that the route calls the controller function you create. Add a `router.put` statement to `routes/people.j`s to update the people entry if it is found, and to return an error if it isn’t. The processing for this should be in the controller. Do a `router.delete` statement as well. Test these using Postman. For the delete, you might use `Array.filter()` to create the updated people array.
 
-## Optional Additional Assignment
+***
+
+**Optional Additional Assignment**
 
 This optional assignment gives some idea of how authentication might work. You will use the `cookie-parser` npm package, so do an `npm install` for that package. Cookies are set, typically by the back end, the browser then stores them and attaches them to each subsequent request. This allows us to add some “state” to each HTTP request. That is, the browser and backend can ‘remember’ some information automatically across requests, like for example, which user is making these requests. Add to `app.js` a require statement for `cookie-parser`. Then, right after you parse the body of the request, add a statement to parse the cookies:
 
