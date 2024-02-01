@@ -1,4 +1,4 @@
-You continue to work in the `jobs-ejs` repository. Create a branch called `lesson14` for this week’s work.
+You continue to work in the `jobs-ejs` repository. Create a branch called `lesson14` for this week’s work.  This assignment is intended to be short and simple so you can make progress on your final project.
 
 ### A Couple of Tips
 
@@ -101,7 +101,3 @@ You need to include the auth middleware in the `app.use`, because these are prot
 5. Add a link to `index.html` for the `/jobs` URL.
 6. Try it out!
 7. There is one more step. You need to make your application more secure! You should configure the helmet, xss-clean, and express-rate-limit packages, just as you did for Lesson 10\. Then try the application out one more time. CORS is not needed in this case.
-
-### Submitting Your Work
-
-The usual steps apply. This lesson is intended to be short and simple, as you need to progress on your final projects.
