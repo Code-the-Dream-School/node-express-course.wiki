@@ -59,4 +59,5 @@ Then you add appropriate code to the error handler to handle this case, sending 
 ## Continuing with the Video
 
 The video instruction for this lesson starts at 5:05:30 and continues to 6:28:35.
-[CodingAddict - Build 4 Node/Express Projects](https://youtube.com/watch?v=rltfdjcXjmk&t=18325)
+
+[CodingAddict - Build 4 Node/Express Projects](https://www.youtube.com/watch?v=rltfdjcXjmk&t=18325)
