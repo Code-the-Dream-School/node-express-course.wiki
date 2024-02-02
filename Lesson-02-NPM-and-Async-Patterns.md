@@ -1,6 +1,6 @@
 This lesson covers how to use the node package manager npm to install additional modules from the npm library. It also covers event processing and async patterns in node. There are several introductory videos to watch. External resources mentioned in the main video can be found here:
  - [Medium article on Event Loop in Node.js](https://medium.com/@mmoshikoo/event-loop-in-nodejs-visualized-235867255e81) 
-[What the heck is the event loop anyway?](https://www.youtube.com/watch?v=8aGhZQkoFbQ) 
+ - [What the heck is the event loop anyway?](https://www.youtube.com/watch?v=8aGhZQkoFbQ) 
 
 Watch this video to understand try/catch/throw error handling in JavaScript, which is critical when writing asynchronous code. 
 [try, catch, finally, throw - error handling in JS](https://www.youtube.com/watch?v=cFTFtuEQ-10)
