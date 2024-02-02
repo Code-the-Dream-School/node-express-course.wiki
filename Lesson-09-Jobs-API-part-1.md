@@ -22,4 +22,4 @@ This lesson runs from 6:28:35 to 8:20:35 of the video we've been working through
 
 As with previous lessons, you duplicate the work that the instructor shows, except that instead of creating a Job model, you can choose to create a model of your own choosing. (You can use the `Job` model the instructor uses if you prefer, but it would have to be extended to make a final project.)
 
-[CodingAssignment - Build 4 Node/Express Projects](https://youtu.be/rltfdjcXjmk?t=23306)
+[CodingAssignment - Build 4 Node/Express Projects](https://youtube.com/watch?v=rltfdjcXjmk?t=23306)
