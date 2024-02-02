@@ -96,6 +96,6 @@ you created when you forked —
 
 Once you have created the pull request, you can copy the URL to link the pull request in your homework submission form. The homework submission form is on the main page for this lesson. This will be the general procedure for submitting homework for this course.
 
-[How to Submit a Pull Request](https://youtube.com/watch?v=nhuNCh-ByYc)
+[How to Submit a Pull Request](https://www.youtube.com/watch?v=nhuNCh-ByYc)
 
 When you submit your homework, you also submit your answers to the mindset assignment, if there is one for that lesson.
