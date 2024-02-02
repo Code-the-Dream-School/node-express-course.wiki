@@ -17,7 +17,7 @@ To deploy to Render.com, follow these steps:
 7. Scroll to the bottom and click on Create Web Service. Render.com then builds the application for deployment. The process takes a while. Once the process completes, you see a link in the upper right for your new web service. The URL will be something like `https://jobs-api-<your name>.onrender.com`.
 8. Copy that URL and put it into your Postman tests for the assignment. Then test with Postman. Your application is live!
 
-[Deploying on Render](https://youtube.com/watch?v=DserpvDvUhk)
+[Deploying on Render](https://www.youtube.com/watch?v=DserpvDvUhk)
 
 ### Swagger / OpenAPI documentation
 
