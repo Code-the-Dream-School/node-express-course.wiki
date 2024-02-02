@@ -11,7 +11,7 @@ As for the previous lesson, you may duplicate the work that the instructor shows
 
 The instructor shows how to deploy to Heroku. However, since this video was made, Heroku has announced that they are ending free access for deploying web applications. **Therefore, do not install the Heroku CLI, and do not deploy to Heroku.** Instead, you deploy your application to Render.com. Instructions for deploying to Render.com are found in Coding Assignment below.
 
-[CodingAddict - Build 4 Node/Express Projects](https://youtube.com/watch?v=rltfdjcXjmk?t=30036)
+[CodingAddict - Build 4 Node/Express Projects](https://youtube.com/watch?v=rltfdjcXjmk&t=30036)
 
 ### Concepts: Internet Deployment
 
