@@ -6,7 +6,7 @@ Watch this video to understand try/catch/throw error handling in JavaScript, whi
 [try, catch, finally, throw - error handling in JS](https://www.youtube.com/watch?v=cFTFtuEQ-10)
 
 Now continue watching 
-[FreeCodeCamp's Node Express Course Video](https://youtu.be/Oe421EPjeBE?si=E4vjzLruJirkktjQ&t=6357) 
+[FreeCodeCamp's Node Express Course Video](https://youtu.be/watch?v=Oe421EPjeBE?si=E4vjzLruJirkktjQ&t=6357) 
 
 This week, you watch from 1:45:57 of the video to 3:40:46. 
 As before, the video is broken up into chapters, so that you can review chapters as needed to complete the programming assignment. 
