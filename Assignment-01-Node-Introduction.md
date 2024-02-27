@@ -50,7 +50,7 @@ You can look **[here](https://nodejs.org/api/os.html)** for documentation on the
 # Example of a Windows path:
 C:\Users\JohnSmith\node-express-course\01-node-tutorial\answers
 
-# Exmaple of a Mac or Linux path:
+# Example of a Mac or Linux path:
 /Users/JohnSmith/node-express-course/01-node-tutorial/answers
 ```
 
