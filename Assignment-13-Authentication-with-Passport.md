@@ -2,7 +2,7 @@ In this lesson, you use the `passport` and `passport-local` npm packages to hand
 
 ### First Steps
 
-You continue to work with the same repository as the previous lesson, but you create a new branch called `lesson13`.
+You continue to work with the same repository as the previous lesson, but you create a new branch called `week14`.
 
 The user records are stored in the Mongo database, just as for the Jobs API lesson. You have already copied the `models` directory tree from the Jobs API lesson into the `jobs-ejs` repository. The user model is used unchanged. You configure passport to use that model.
 
