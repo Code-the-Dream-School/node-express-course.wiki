@@ -29,7 +29,7 @@ git commit -m "first commit"
 git push origin main
 ```
 
-The local repository is now associated with your Github repository. There isn’t much in it yet, just the `.gitignore`. Now create the `lesson13` branch, where you will do your work.
+The local repository is now associated with your Github repository. There isn’t much in it yet, just the `.gitignore`. Now create the `week13` branch, where you will do your work.
 
 ### Components and Directories
 
