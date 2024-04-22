@@ -1,4 +1,4 @@
-You continue to work in the `jobs-ejs` repository. Create a branch called `lesson14` for this week’s work.  
+You continue to work in the `jobs-ejs` repository. Create a branch called `week15` for this week’s work.  
 
 ### Fixing the Security
 
