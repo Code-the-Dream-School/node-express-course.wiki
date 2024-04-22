@@ -1,4 +1,4 @@
-You continue with the same jobs-ejs repository from your previous lesson, but create a new branch called lesson 15.
+You continue with the same jobs-ejs repository from your previous lesson, but create a new branch called `week16`.
 
 The instructions below are for the Job model. If you are using a different or modified model, so as to prepare for your final project, you will have to adjust the code below.
 
