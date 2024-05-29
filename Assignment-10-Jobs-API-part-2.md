@@ -22,3 +22,14 @@ To deploy to Render.com, follow these steps:
 ### Swagger / OpenAPI documentation
 
 The section of the video from 9:34:30 to the end discusses setting up a Swagger configuration. When you have an API, you need to document it so that implementers of applications that call the API (like the frontend) know what the available endpoints and operations are. Swagger is the best way to do that. It also creates a graphical user interface so that one can call the APIs directly from the UI. You should watch this section so that you understand how a Swagger configuration may be created and what functions it provides. However, this section of the video gets a bit complicated, so you are not required to implement Swagger for your application, but it’s a great idea to watch this section and familiarize yourself with the concept of Swagger. If possible, try to implement it as a bonus task this week.
+
+### Final Project Proposal
+
+Last week in your lesson, we wanted you to start thinking about your final project.  On the assignment submission form this week you'll need to enter in details about the project you want to build.  Your assignment reviewer will read your responses and either approve your project for you to start building as your final project, or will suggest changes.  If you don't hear from your reviewer by the end of this coming week (the review week) please contact your Cohort Leader.
+
+The details you'll need to share are: 
+* Project Concept: what is the idea and purpose of your project?
+* Project Data Models: what types of data will you be using in your project and how do those pieces of data need to connect with each other?
+* Project Features/Functions: what additional features or functionality will your project include? (ex. login, authentication, testing, etc.)
+
+If you're not sure where to start with your project idea, schedule a 1:1 mentor session and talk through it!  We're here to help!
