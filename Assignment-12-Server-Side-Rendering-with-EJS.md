@@ -22,7 +22,7 @@ Once the repository has been created, you need to associate the Github repositor
 
 Click on the clipboard icon next to the URL to copy it. Then, in your laptop session for the jobs-ejs repository, type the following, where the URL is the one you copied to your clipboard
 
-```
+```bash
 git remote add origin <paste URL here>
 git add -A
 git commit -m "first commit"
@@ -60,7 +60,7 @@ You should also install `eslint`, `prettier`, and `nodemon` as **dev dependencie
 
 You will write to the Mongo database, so to save time, you can copy two directory trees from the `06-jobs-api` directory. You can use the following commands (you may have to adjust these depending on your directory structure / where you’ve set up your folders):
 
-```
+```bash
 cp -r ../06-jobs-api/db .
 cp -r ../06-jobs-api/models .
 ```
@@ -129,7 +129,7 @@ This boilerplate has crude page not found handling, as well as error handling. T
 
 Create `views/secretWord.ejs`. The file should look as follows:
 
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -168,7 +168,7 @@ If the application has a lot of boilerplate, headers and footers and so on, we d
 
 `views/partials/head.ejs`
 
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -182,7 +182,7 @@ If the application has a lot of boilerplate, headers and footers and so on, we d
 
 `views/partials/header.ejs`
 
-```
+```html
 <h1>The Jobs EJS Application</h1>
 <hr />
 ```
@@ -198,7 +198,7 @@ If the application has a lot of boilerplate, headers and footers and so on, we d
 
 Then change `views/secretWord.ejs` to substitute include statements, so that the whole thing reads:
 
-```
+```html
 <%- include("partials/head.ejs") %>
 <%- include("partials/header.ejs") %>
   <p>The secret word is: <%= secretWord %></p>
@@ -306,7 +306,7 @@ As the user performs operations, you need to inform them of the result. You do t
 
 Add the following code. Note that this code must come after the `app.use` that sets up sessions, because flash depends on sessions:
 
-```
+```javascript
 app.use(require("connect-flash")());
 ```
 
@@ -327,7 +327,7 @@ app.post("/secretWord", (req, res) => {
 
 These messages should be displayed on the next screen. Note that you can have multiple info or error messages. In order for them to be displayed, we need to add code in the view, in the `header.js` partial template, as follows:
 
-```
+```html
 <h1>The Jobs EJS Application</h1>
 <% if (errors) {
   errors.forEach((err) => { %>

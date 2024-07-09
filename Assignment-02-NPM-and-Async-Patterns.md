@@ -1,6 +1,6 @@
 For week 1, you created files in the `node-express-course/01-node-tutorial/answers` directory. For week 2, you’ll continue to do your work in that same directory. However, before you do your work for this week, you must switch to a new git branch. While the week1 branch is active, use the command
 
-```
+```bash
 git checkout -b week2
 ```
 
@@ -21,12 +21,12 @@ The instructor does provide examples if you need them. Just like the previous le
 You do not want to store the contents of `node_modules` in Github, because they are already present on the web as public files, accessible by npm. As well, the `node_modules` folder can get very large, which would slow down our git operations if we include it. The `.DS_Store` file is sometimes created by the Mac operating system, and you don’t need that one in Github either.
 2. Within your `answers` directory, run the command `npm init`. You can accept all the defaults, except you can enter your name when it prompts you for author. This creates a `package.json` file.
 3. Enter the following command:  
-```  
+```bash 
     npm install nodemon --save-dev  
 ```  
 As the instructor has described, `npm` gives you access to a large library of reusable code, available at [npmjs.com](https://www.npmjs.com/). You have just installed one package, but you have also installed all its dependencies, and they are all stored in the `./node_modules` directory. You can see what you have installed by looking at package-lock.json (which is automatically generated and updated whenever you install, update, or remove packages). You will never need to manually modify the `package-lock.json` file, though you _can_ make changes to the `package.json` file. The package you’ve just installed `nodemon`, is very useful for development, but you wouldn’t want to deploy it to the cloud, as it is not useful in production, so it is installed as a “dev dependency”.
 4. Edit the `package.json` file. This file manages your project, enabling others to contribute and also providing a means to deploy the project to the cloud. You can read a description of package.json [here](https://nodesource.com/blog/the-basics-of-package-json-in-node-js-and-npm/). There is one other entry that is often useful, called engines. This can be used to specify which version of node your package requires. But for now, you are just going to set up the scripts stanza. Edit it to look like the following:  
-```  
+```json 
       "scripts": {  
         "test": "echo \"Error: no test specified\" && exit 1",  
         "dev": "nodemon prompter.js",  
@@ -116,7 +116,7 @@ Ok, that’s the summary. Be sure that you understand this. We will do a lot of 
 Now for the programs to write for this assignment:
 
 1. Create a program named `writeWithPromisesAwait.js` inside the `01-node-tutorial/answers` folder. We are going to use the fs.promises package. `fs` is the built-in “File system” set of functions in [Node](https://nodejs.org/api/fs.html#promises-api). By adding `.promises` we’re going to access the versions of those built-in functions that return a Promise as their result. You’d start with the following code:  
-```  
+```javascript 
 const { writeFile, readFile } = require("fs").promises;  
 ```  
 Then create an `async function` called `writer` that takes 0 arguments, and that writes three lines to a file named temp.txt, by calling the `writeFile` function with `await`. The Promise version of `writeFile` takes the same arguments as the one you used in last week’s exercise `10-fs-sync` but will return a Promise instead of a result directly.  

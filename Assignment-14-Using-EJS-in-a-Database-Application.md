@@ -39,13 +39,13 @@ POST /jobs/delete/:id (Delete an entry)
 
 In your table, you’ll have a button for edit and a button for delete. The button for edit should do a GET, so that’s a link. A good way to make a link look like a button is to put the button inside the link, as follows:
 
-```
+```html
 <a href="/jobs/edit/2093410392"><button type="button>edit</button></a>
 ```
 
 Of course, the URL in the href should have the actual ID of the entry. The button for delete should do a POST. How do you make a button do a POST? As follows:
 
-```
+```html
 <form method="POST" action="/jobs/delete/0qw9a09as0d9f" style="display: inline">
   <button>delete</button>
   <input type="hidden" name="_csrf" value="<%= _csrf %>" />
@@ -62,7 +62,7 @@ res.render("jobs", { jobs });
 
 This render call is going to load and parse` /views/jobs.ejs`, passing the array as a local variable to that template. Now you need to construct the table, using EJS code. It will look something like this:
 
-```
+```html
     <h2>Jobs List</h2>
     <table id="jobs-table">
       <tr id="jobs-table-header">
@@ -87,7 +87,7 @@ This render call is going to load and parse` /views/jobs.ejs`, passing the array
 
 Of course, you also have `include` statements for the header and footer in this ejs file. You see the conditional JavaScript logic in the EJS brackets `<% %>.` But, the buttons aren’t going to do anything yet. So you need to substitute this for the edit button:
 
-```
+```html
 <a href="/jobs/edit/<%= job.id %>">
   <button type="button">edit</button>
 </a>

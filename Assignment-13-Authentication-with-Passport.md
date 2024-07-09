@@ -18,7 +18,7 @@ The `index.ejs` view just shows links to login or register. The `logon.ejs` view
 
 `views/index.ejs`:
 
-```
+```html
 <%- include("partials/head.ejs") %>
 <%- include("partials/header.ejs") %>
 <% if (user) { %>
@@ -32,7 +32,7 @@ The `index.ejs` view just shows links to login or register. The `logon.ejs` view
 
 `views/logon.ejs`:
 
-```
+```html
 <%- include("partials/head.ejs") %>
 <%- include("partials/header.ejs") %>
 <form method="POST">
@@ -56,7 +56,7 @@ The `index.ejs` view just shows links to login or register. The `logon.ejs` view
 
 `views/register.js`
 
-```
+```html
 <%- include("partials/head.ejs") %>
 <%- include("partials/header.ejs") %>
 <form method="POST">
@@ -88,7 +88,7 @@ The `index.ejs` view just shows links to login or register. The `logon.ejs` view
 
 Revised `views/partials/header.ejs`:
 
-```
+```html
 <h1>The Jobs EJS Application</h1>
 <% if (user) { %>
    <p>User <%= user.name %> is logged on.</p>

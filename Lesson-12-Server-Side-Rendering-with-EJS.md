@@ -4,7 +4,7 @@ Server-side rendering is in some respects easier than writing first an API and t
 
 In EJS, there are really only three kinds of embedded JavaScript statements:
 
-```
+```html
 <%- include 'filename' %>
 <% code %>
 <%= code %>

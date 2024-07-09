@@ -4,7 +4,7 @@ Create a directory called `public`. This is for the HTML and JavaScript files fo
 
 This lesson does not involve the creation of any new Node or Express functions. It is all client-side HTML and JavaScript.
 
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -128,7 +128,7 @@ For each of these divs, there is a separate module controlling its operation.
 
 To begin, add the following line to index.html, right above the close of the body tag:
 
-```
+```html
 <script src="./index.js" type="module"></script>
 ```
 

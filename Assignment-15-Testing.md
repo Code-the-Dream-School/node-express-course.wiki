@@ -3,7 +3,7 @@ You continue with the same jobs-ejs repository from your previous lesson, but cr
 The instructions below are for the Job model. If you are using a different or modified model, so as to prepare for your final project, you will have to adjust the code below.
 
 The first step is to install the packages you will need.  These are development dependencies -- you do not need them in your runtime, if you deploy this application to the internet -- so you install them with the ```--save-dev``` flag.  You need mocha, chai, puppeteer, @faker-js/faker, and factory-bot, as follows:
-```
+```bash
 npm install --save-dev mocha
 npm install --save-dev chai
 npm install --save-dev chai-http
@@ -17,7 +17,7 @@ A suggestion: You probably should update the connect-mongodb-session package. Th
 
 Create a test directory in your repository. This is where you will put the actual test cases.  Edit your
 .env file.  Currently you have a line for MONGO_URI.  Duplicate the line, and then change the copy to MONGO_URI_TEST.  Add "-test" onto the end of the value.  This gives you a separate test database.  Edit your package.json.  In the scripts stanza, the line for "test" should be changed to read:
-```
+```json
   "test": "NODE_ENV=test mocha tests/*.js --timeout 5000 --exit",
 ```
 which will cause the tests to run.  It also sets the NODE_ENV environment variable, which we'll use to load the test version of the database.  Edit your app.js.  You'll have a line that reads something like:
